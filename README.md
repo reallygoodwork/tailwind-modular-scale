@@ -27,7 +27,7 @@ This enables exponential scaling for all spacing utilities (`py-4`, `px-12`, `w-
 ## Installation
 
 ```bash
-npm install tailwindcss-modular-scale
+npm install @reallygoodwork/tailwindcss-modular-scale
 ```
 
 ## Usage

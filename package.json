@@ -1,10 +1,21 @@
 {
-  "name": "tailwindcss-modular-scale",
+  "name": "@reallygoodwork/tailwindcss-modular-scale",
   "version": "1.0.0",
   "description": "TailwindCSS v4 plugin to override spacing utilities with exponential modular scaling",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "homepage": "https://github.com/reallygoodwork/tailwind-modular-scale",
+  "bugs": {
+    "url": "https://github.com/reallygoodwork/tailwind-modular-scale/issues"
+  },
+  "keywords": [
+    "tailwindcss",
+    "tailwindcss-plugin",
+    "modular-scale",
+    "spacing",
+    "design-tokens"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -20,21 +31,20 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build"
   },
-  "keywords": [
-    "tailwindcss",
-    "tailwindcss-plugin",
-    "modular-scale",
-    "spacing",
-    "design-tokens"
-  ],
-  "author": "",
+  "author": "Really Good Work Inc.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reallygoodwork/tailwind-modular-scale.git"
+  },
   "peerDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
     "@tailwindcss/vite": "^4.0.0",
