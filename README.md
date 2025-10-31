@@ -54,7 +54,7 @@ In your CSS file, define the modular scale factor in your `@theme` block:
 ```ts
 // vite.config.ts
 import tailwindcss from '@tailwindcss/vite'
-import modularScale from 'tailwindcss-modular-scale/vite'
+import modularScale from '@reallygoodwork/tailwindcss-modular-scale/vite'
 
 export default {
   plugins: [
@@ -69,7 +69,7 @@ export default {
 ```ts
 // postcss.config.js
 import tailwindcss from '@tailwindcss/postcss'
-import modularScale from 'tailwindcss-modular-scale/postcss'
+import modularScale from '@reallygoodwork/tailwindcss-modular-scale/postcss'
 
 export default {
   plugins: [
