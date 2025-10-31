@@ -1,0 +1,51 @@
+{
+  "name": "tailwindcss-modular-scale",
+  "version": "1.0.0",
+  "description": "TailwindCSS v4 plugin to override spacing utilities with exponential modular scaling",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./vite": {
+      "types": "./dist/vite.d.ts",
+      "default": "./dist/vite.js"
+    },
+    "./postcss": {
+      "types": "./dist/postcss.d.ts",
+      "default": "./dist/postcss.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tailwindcss",
+    "tailwindcss-plugin",
+    "modular-scale",
+    "spacing",
+    "design-tokens"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "vite": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "semantic-release": "^25.0.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "postcss": "^8.4.0"
+  }
+}
